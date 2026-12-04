@@ -121,3 +121,11 @@ pre-release: macOS and Windows will both warn before running them.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Git hooks
+
+One-time setup after cloning, so the repo's commit hooks run:
+
+```sh
+git config core.hooksPath .githooks
+```

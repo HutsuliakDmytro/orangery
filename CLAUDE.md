@@ -24,3 +24,9 @@ pnpm --filter "...[origin/main]" check   # only what changed (CI)
 ```
 
 When working on a task, read the app's own CLAUDE.md and PLAN.md first; this file only sets the workspace-wide rules.
+
+## Атрибуція в git і PR
+
+У повідомлення комітів і описи PR ніколи не додавати трейлери `Co-Authored-By: Claude …`
+чи `Claude-Session: …` і рядок «Generated with Claude Code». Хук `.githooks/commit-msg`
+вирізає їх із повідомлень комітів (`git config core.hooksPath .githooks`).
